@@ -1,0 +1,1 @@
+En este módulo se entregará información básica de qué es Googleform y para qué sirve. Luego se dará paso a la explicación de cómo preparar un quiz y cómo usarlo con los estudiantes.
