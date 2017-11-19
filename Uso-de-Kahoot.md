@@ -1,0 +1,2 @@
+Introducción:
+En este módulo se entregará información básica de qué es Kahoot y para qué sirve. Luego se dará paso a crear una cuenta y luego la explicación de cómo preparar un quiz y cómo usarlo en los cursos.
