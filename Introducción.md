@@ -1,0 +1,1 @@
+En este módulo se realizará una introducción con el fin de que los profesores en capacitación tengan un sustento teórico para entender la importancia del uso de las TIC en la evaluación instantánea dentro del aula.
