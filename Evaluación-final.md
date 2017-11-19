@@ -1,0 +1,1 @@
+Se concluirá el proyecto de formación con una evaluación en dónde se les solicitará a los formandos realizar un test de cada uno de los programas y aplicarlos con uno de los cursos con los que ellos trabajan. Deberán presentar: el test creado, las estadísticas obtenidas y una reflexión breve de cómo les pareció el funcionamiento de cada uno. Se evaluará a través de una rúbrica.
